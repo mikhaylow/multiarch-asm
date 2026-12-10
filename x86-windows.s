@@ -1,7 +1,3 @@
- /*
- * Assembler x86-64 Windows
- */
-
 	.file	"main.c"
 	.text
 	.def	__main;	.scl	2;	.type	32;	.endef

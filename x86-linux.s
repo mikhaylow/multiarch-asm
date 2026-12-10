@@ -1,7 +1,3 @@
- /*
- * Assembler x86-64 Linux.
- */
-
 	.file	"main.c"
 	.text
 	.globl	main
